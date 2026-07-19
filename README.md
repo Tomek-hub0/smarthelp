@@ -37,7 +37,7 @@ The user interface features an interactive, smooth CSS-animated AI guide that re
 
 1. **Clone the repository:**
 
-    git clone https://github.com/your-username/smarthelp.git
+    git clone https://github.com/Tomek-hub0/smarthelp
 
 2. **Database Setup:**
 Import the structural layout variables and tables into your PostgreSQL instance.
